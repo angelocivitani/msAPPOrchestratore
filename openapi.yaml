@@ -1,0 +1,1737 @@
+openapi: 3.0.1
+info:
+  title: ms00400-ms-app-orchestatore
+  description: ms-app-orchestatore
+  version: 1.0.0
+servers:
+  - url: 'http://localhost:8080'
+    description: Generated server url
+paths:
+  /ActivityPayPensFE/msAppOrchestatore/getSwagger:
+    get:
+      tags:
+        - get Swagger
+      description: get Swagger
+      operationId: ms-app-orchestatore
+      responses:
+        '200':
+          description: get Swagger
+          content:
+            application/json:
+              schema:
+                type: string
+  /ActivityPayPensFE/msAppOrchestatore/postSwagger:
+    post:
+      tags:
+        - post Swagger
+      description: post Swagger
+      operationId: ms-app-orchestatore
+      responses:
+        '200':
+          description: post Swagger
+          content:
+            application/json:
+              schema:
+                type: string
+  /ActivityPayPensFE/msAppOrchestatore/amministratore/gestioneMail:
+    get:
+      tags:
+        - amministratore-controller
+      summary: gestioneMail
+      operationId: gestioneMailUsingGET
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/autenticazione/autenticazione:
+    post:
+      tags:
+        - autenticazione-controller
+      summary: autenticazione
+      operationId: autenticazioneUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/destinatarioMail/eliminaDestinatarioMailById:
+    post:
+      tags:
+        - destinatario-mail-controller
+      summary: eliminaDestinatarioMailById
+      operationId: eliminaDestinatarioMailByIdUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/destinatarioMail/ricercaDestinatari:
+    post:
+      tags:
+        - destinatario-mail-controller
+      summary: ricercaDestinatari
+      operationId: ricercaDestinatariUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/destinatarioMail/salvaDestinatarioMail:
+    post:
+      tags:
+        - destinatario-mail-controller
+      summary: salvaDestinatarioMail
+      operationId: salvaDestinatarioMailUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/attivitaTimeLine:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: attivitaTimeLine
+      operationId: attivitaTimeLineUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/copiaAttivitaMese:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: copiaAttivitaMese
+      operationId: copiaAttivitaMeseUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/eliminaAttivita:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: eliminaAttivita
+      operationId: eliminaAttivitaUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/estraiAttivita:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: estraiAttivita
+      operationId: estraiAttivitaUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/numeroAttivitaPerGiorno:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: numeroAttivitaPerGiorno
+      operationId: numeroAttivitaPerGiornoUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/ricercaAttivita:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: ricercaAttivita
+      operationId: ricercaAttivitaUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/ricercaAttivitaByDataInizioMinoreDataFineMaggiore:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: ricercaAttivitaByDataInizioMinoreDataFineMaggiore
+      operationId: ricercaAttivitaByDataInizioMinoreDataFineMaggioreUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/ricercaAttivitaByDataInizio:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: ricercaAttivitaByDataInizio
+      operationId: ricercaAttivitaByDataInizioUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/ricercaAttivitaSuGantt:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: ricercaAttivitaSuGantt
+      operationId: ricercaAttivitaSuGanttUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/ricercaAttivitaOrdinateSuGantt:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: ricercaAttivitaOrdinateSuGantt
+      operationId: ricercaAttivitaOrdinateSuGanttUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/ricercaAttivitaInScadenza:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: ricercaAttivitaInScadenza
+      operationId: ricercaAttivitaInScadenzaUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/ricercaAttivitaListPerDataFineDaA:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: ricercaAttivitaListPerDataFineDaA
+      operationId: ricercaAttivitaListPerDataFineDaAUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/ricercaAttivitaPerAnnoMese:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: ricercaAttivitaPerAnnoMese
+      operationId: ricercaAttivitaPerAnnoMeseUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/salvaAttivita:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: salvaAttivita
+      operationId: salvaAttivitaUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/aggiornaListaAttivitaParallele:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: aggiornaListaAttivitaParallele
+      operationId: aggiornaListaAttivitaParalleleUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/ricercaAttivitaByIdGantt:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: ricercaAttivitaByIdGantt
+      operationId: ricercaAttivitaByIdGanttUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/ricercaAttivitaByNomeAttivita:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: ricercaAttivitaByNomeAttivita
+      operationId: ricercaAttivitaByNomeAttivitaUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dettaglioAttivita/ricercaAttivitaByDataInizioMinoreDataFineMaggioreByIdGantt:
+    post:
+      tags:
+        - dettaglio-attivita-controller
+      summary: ricercaAttivitaByDataInizioMinoreDataFineMaggioreByIdGantt
+      operationId: ricercaAttivitaByDataInizioMinoreDataFineMaggioreByIdGanttUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/home/home:
+    get:
+      tags:
+        - home-controller
+      summary: home
+      operationId: homeUsingGET
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/isRunning:
+    get:
+      tags:
+        - is-running-controller
+      summary: isRunning
+      operationId: isRunningUsingGET
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: array
+                items:
+                  type: string
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/authenticate:
+    post:
+      tags:
+        - jwt-authentication-controller
+      summary: generateAuthenticationToken
+      operationId: generateAuthenticationTokenUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              "$ref": "#/components/schemas/JwtRequest"
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/prototipoMail/eliminaPrototipoMailById:
+    post:
+      tags:
+        - prototipo-mail-controller
+      summary: eliminaPrototipoMailById
+      operationId: eliminaPrototipoMailByIdUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/prototipoMail/inviaMail:
+    post:
+      tags:
+        - prototipo-mail-controller
+      summary: inviaMail
+      operationId: inviaMailUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/prototipoMail/ricercaMail:
+    post:
+      tags:
+        - prototipo-mail-controller
+      summary: ricercaMail
+      operationId: ricercaMailUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/prototipoMail/salvaPrototipoMail:
+    post:
+      tags:
+        - prototipo-mail-controller
+      summary: salvaPrototipoMail
+      operationId: salvaPrototipoMailUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/tipoProfilo/ricercaTipoProfilo:
+    post:
+      tags:
+        - tipo-profilo-controller
+      summary: ricercaTipoProfilo
+      operationId: ricercaTipoProfiloUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/tipoProfiloPermessi/ricercaTipoProfiloPermessi:
+    post:
+      tags:
+        - tipo-profilo-permessi-controller
+      summary: ricercaTipoProfiloPermessi
+      operationId: ricercaTipoProfiloPermessiUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/tipoStatoAttivita/findAll:
+    get:
+      tags:
+        - tipo-stato-attivita-controller
+      summary: findAll
+      operationId: findAllUsingGET
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/audit/attivita/{idAttivita}/logs:
+    get:
+      tags:
+        - log-stato-attivita-controller
+      summary: Ottiene i log di stato per un'attività specifica
+      operationId: getLogsByAttivitaUsingGET
+      parameters:
+        - name: idAttivita
+          in: path
+          required: true
+          schema:
+            type: integer
+            format: int64
+          description: Identificativo univoco dell'attività
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/trackedEmails/searchTrackedEmailsPaginated:
+    post:
+      tags:
+        - email-tracking-controller
+      summary: Ricerca email tracciate con paginazione
+      operationId: searchTrackedEmailsPaginatedUsingPOST
+      requestBody:
+        description: Criteri di ricerca per le email tracciate
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Risposta paginata delle email tracciate
+          content:
+            application/json:
+              schema:
+                type: object
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/ganttMultipli/estraiGanttMultipli:
+    post:
+      tags:
+        - gantt-multipli-controller
+      summary: estraiGanttMultipli
+      operationId: estraiGanttMultipliUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/ganttMultipli/estraiTuttiGliStatiDelGantt:
+    post:
+      tags:
+        - gantt-multipli-controller
+      summary: estraiTuttiGliStatiDelGantt
+      operationId: estraiTuttiGliStatiDelGanttUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/ganttMultipli/estraiGanttDaModificareById:
+    post:
+      tags:
+        - gantt-multipli-controller
+      summary: estraiGanttDaModificareById
+      operationId: estraiGanttDaModificareByIdUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description:
+            Not Found
+  /ActivityPayPensFE/msAppOrchestatore/ganttMultipli/salvaGanttInCreazione:
+    post:
+      tags:
+        - gantt-multipli-controller
+      summary: salvaGanttInCreazione
+      operationId: salvaGanttInCreazioneUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/ganttMultipli/salvaGanttInModifica:
+    post:
+      tags:
+        - gantt-multipli-controller
+      summary: salvaGanttInModifica
+      operationId: salvaGanttInModificaUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/ganttMultipli/salvaStatoGanttInApprovato:
+    post:
+      tags:
+        - gantt-multipli-controller
+      summary: salvaStatoGanttInApprovato
+      operationId: salvaStatoGanttInApprovatoUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/ganttMultipli/eliminaInteroGanttById:
+    post:
+      tags:
+        - gantt-multipli-controller
+      summary: eliminaInteroGanttById
+      operationId: eliminaInteroGanttByIdUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/ganttMultipli/cercaGanttCondivisiByNome:
+    post:
+      tags:
+        - gantt-multipli-controller
+      summary: cercaGanttCondivisiByNome
+      operationId: cercaGanttCondivisiByNomeUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/ganttMultipli/estraiTuttiGantt:
+    post:
+      tags:
+        - gantt-multipli-controller
+      summary: estraiTuttiGantt
+      operationId: estraiTuttiGanttUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/gruppoDiLavoro/estraiTuttiGruppiDiLavoro:
+    post:
+      tags:
+        - gruppo-lavoro-controller
+      summary: estraiTuttiGruppiDiLavoro
+      operationId: estraiTuttiGruppiDiLavoroUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/gruppoDiLavoro/cercaGruppiByGanttId:
+    post:
+      tags:
+        - gruppo-lavoro-controller
+      summary: cercaGruppiByGanttId
+      operationId: cercaGruppiByGanttIdUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/gruppoDiLavoro/estraiGruppiConFiltro:
+    post:
+      tags:
+        - gruppo-lavoro-controller
+      summary: estraiGruppiConFiltro
+      operationId: estraiGruppiConFiltroUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/gruppoDiLavoro/salvaGruppoInCreazione:
+    post:
+      tags:
+        - gruppo-lavoro-controller
+      summary: salvaGruppoInCreazione
+      operationId: salvaGruppoInCreazioneUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/gruppoDiLavoro/estraiGruppoDaModificareById:
+    post:
+      tags:
+        - gruppo-lavoro-controller
+      summary: estraiGruppoDaModificareById
+      operationId: estraiGruppoDaModificareByIdUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/gruppoDiLavoro/salvaGruppoInModifica:
+    post:
+      tags:
+        - gruppo-lavoro-controller
+      summary: salvaGruppoInModifica
+      operationId: salvaGruppoInModificaUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/gruppoDiLavoro/eliminaInteroGruppo:
+    post:
+      tags:
+        - gruppo-lavoro-controller
+      summary: eliminaInteroGruppo
+      operationId: eliminaInteroGruppoUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/priorita/estraiTutteLePriorita:
+    post:
+      tags:
+        - priorita-controller
+      summary: estraiTutteLePriorita
+      operationId: estraiTutteLePrioritaUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/direzione/estraiTutteLeDirezioni:
+    post:
+      tags:
+        - direzione-controller
+      summary: estraiTutteLeDirezioni
+      operationId: estraiTutteLeDirezioniUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/referente/ricercaReferenti:
+    post:
+      tags:
+        - referente-controller
+      summary: ricercaReferenti
+      operationId: ricercaReferentiUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/applicazione/ricercaApplicazionePerNome:
+    post:
+      tags:
+        - applicazione-controller
+      summary: ricercaApplicazionePerNome
+      operationId: ricercaApplicazionePerNomeUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/storicoStatoGantt/ricercaStoricoStatoGanttByIdGantt:
+    post:
+      tags:
+        - storicoStatoGantt-controller
+      summary: ricercaStoricoStatoGanttByIdGantt
+      operationId: ricercaStoricoStatoGanttByIdGanttUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/personalePlusFull/cercaComponentiPerGruppoByNomeCognome:
+    post:
+      tags:
+        - personalePlusFull-controller
+      summary: cercaComponentiPerGruppoByNomeCognome
+      operationId: cercaComponentiPerGruppoByNomeCognomeUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/personalePlusFull/cercaReferentiPerGruppoByNomeCognome:
+    post:
+      tags:
+        - personalePlusFull-controller
+      summary: cercaReferentiPerGruppoByNomeCognome
+      operationId: cercaReferentiPerGruppoByNomeCognomeUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/legameAttivitaCollegata/salvaLegamiAttivitaCollegate:
+    post:
+      tags:
+        - legameAttivitaCollegata-controller
+      summary: salvaLegamiAttivitaCollegate
+      operationId: salvaLegamiAttivitaCollegateUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/legameAttivitaCollegata/ricercaLegamiAttivitaCollegateByIdAttivita:
+    post:
+      tags:
+        - legameAttivitaCollegata-controller
+      summary: ricercaLegamiAttivitaCollegateByIdAttivita
+      operationId: ricercaLegamiAttivitaCollegateByIdAttivitaUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/utenteRegistrato/cercaUtenteRegistratoByMatricola:
+    post:
+      tags:
+        - utenteRegistrato-controller
+      summary: cercaUtenteRegistratoByMatricola
+      operationId: cercaUtenteRegistratoByMatricolaByIdAttivitaUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/utenteRegistrato/inserisciNuovoUtenteRegistrato:
+    post:
+      tags:
+        - utenteRegistrato-controller
+      summary: inserisciNuovoUtenteRegistrato
+      operationId: inserisciNuovoUtenteRegistratoUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dashboard/supervisor/cercaAttivitaGestiteDaiGruppiDelSupervisor:
+    post:
+      tags:
+        - cercaAttivitaGestiteDaiGruppiDelSupervisor-controller
+      summary: cercaAttivitaGestiteDaiGruppiDelSupervisor
+      operationId: cercaAttivitaGestiteDaiGruppiDelSupervisorUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dashboard/cercaTutteAttivitaLegateAlTipoUtente:
+    post:
+      tags:
+        - cercaTutteAttivitaLegateAlTipoUtente-controller
+      summary: cercaTutteAttivitaLegateAlTipoUtente
+      operationId: cercaTutteAttivitaLegateAlTipoUtenteUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dashboard/cercaGanttPerTipoUtenteByIdGantt:
+    post:
+      tags:
+        - cercaGanttPerTipoUtenteByIdGantt-controller
+      summary: cercaGanttPerTipoUtenteByIdGantt
+      operationId: cercaGanttPerTipoUtenteByIdGanttUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /ActivityPayPensFE/msAppOrchestatore/dashboard/cercaTuttiGruppiLegatiAlTipoUtente:
+    post:
+      tags:
+        - cercaTuttiGruppiLegatiAlTipoUtente-controller
+      summary: cercaTuttiGruppiLegatiAlTipoUtente
+      operationId: cercaTuttiGruppiLegatiAlTipoUtenteUsingPOST
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            "*/*":
+              schema:
+                type: object
+        '201':
+          description: Created
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+components:
+  schemas:
+    JwtRequest:
+      title: JwtRequest
+      type: object
+      properties:
+        password:
+          type: string
+        username:
+          type: string
